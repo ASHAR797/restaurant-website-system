@@ -64,13 +64,13 @@
     "badge": "Neighborhood Diner · Open Daily",
     "title": "Hot coffee, buttermilk pancakes, and a booth waiting.",
     "text": "Serving classic American breakfast all day, smash burgers, crisp sandwiches, and homemade pie on Mercer Street.",
-    "image": "images/image_1.png",
+    "image": "images/image_1.webp",
     "imageAlt": "Stack of buttermilk pancakes with butter and warm maple syrup"
   },
   "story": {
     "label": "Our Story",
     "title": "A neighborhood fixture since day one.",
-    "image": "images/image_7.png",
+    "image": "images/image_7.webp",
     "imageAlt": "Booths inside the diner",
     "paragraphs": [
       "Mercer Diner brings together an open griddle, bottomless diner coffee, and familiar comfort food made from scratch every morning.",
@@ -94,25 +94,25 @@
     "text": "Fresh house roast, hand-spun shakes, and our open griddle from morning through late evening.",
     "items": [
       {
-        "image": "images/gallery_1.png",
+        "image": "images/gallery_1.webp",
         "alt": "Pancakes and burgers on an open diner griddle",
         "caption": "Open Griddle Morning Rush",
         "tag": "All Day"
       },
       {
-        "image": "images/gallery_2.png",
+        "image": "images/gallery_2.webp",
         "alt": "Black coffee poured into a cream diner mug",
         "caption": "Bottomless House Roast",
         "tag": "Counter"
       },
       {
-        "image": "images/gallery_3.png",
+        "image": "images/gallery_3.webp",
         "alt": "Strawberry and vanilla milkshakes with whipped cream",
         "caption": "Hand-Spun Milkshakes",
         "tag": "Fountain"
       },
       {
-        "image": "images/gallery_4.png",
+        "image": "images/gallery_4.webp",
         "alt": "Glass display case with apple and berry pies",
         "caption": "Homemade Orchard Pie Case",
         "tag": "Baked Daily"

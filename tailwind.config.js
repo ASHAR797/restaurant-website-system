@@ -90,7 +90,7 @@ const theme = {
         'label': ['"DM Sans"', 'sans-serif'],
       },
       fontSize: {
-        'display-lg': ['48px', { lineHeight: '56px', letterSpacing: '-1.5px', fontWeight: '500' }],
+        'display-lg': ['48px', { lineHeight: '52px', letterSpacing: '-1.5px', fontWeight: '500' }],
         'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.5px', fontWeight: '500' }],
         'editorial-lg': ['56px', { lineHeight: '62px', letterSpacing: '-1px', fontWeight: '500' }],
         'editorial-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.5px', fontWeight: '500' }],
