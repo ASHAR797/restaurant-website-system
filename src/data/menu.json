@@ -1,0 +1,63 @@
+{
+  "label": "All-Day Menu",
+  "title": "Diner Favorites",
+  "currency": "$",
+  "categories": [
+    {
+      "name": "Breakfast",
+      "items": [
+        {
+          "name": "Buttermilk Pancakes",
+          "price": 14.0,
+          "description": "Three golden griddle cakes with whipped butter and warm maple syrup.",
+          "image": "images/image_1.png"
+        },
+        {
+          "name": "Two Eggs & Beef Sausage",
+          "price": 16.5,
+          "description": "Farm eggs any style, seared beef breakfast sausage, crispy hash browns, and sourdough toast.",
+          "image": "images/image_2.png"
+        },
+        {
+          "name": "Hubcap Griddle Cakes",
+          "price": 16.0,
+          "description": "Plate-sized buttermilk pancake served with whipped butter and warm maple syrup.",
+          "image": "images/image_5.png"
+        }
+      ]
+    },
+    {
+      "name": "Burgers",
+      "items": [
+        {
+          "name": "Double Smash Burger",
+          "price": 17.5,
+          "description": "Two seared beef patties, American cheddar, house pickles, grilled onions, and diner fries.",
+          "image": "images/image_3.png"
+        }
+      ]
+    },
+    {
+      "name": "Sandwiches",
+      "items": [
+        {
+          "name": "Crispy Chicken Sandwich",
+          "price": 16.0,
+          "description": "Buttermilk-fried chicken breast, crisp slaw, dill pickles, and toasted brioche bun.",
+          "image": "images/image_4.png"
+        }
+      ]
+    },
+    {
+      "name": "Desserts",
+      "items": [
+        {
+          "name": "Warm Apple Pie",
+          "price": 9.5,
+          "description": "Flaky butter crust, cinnamon-spiced orchard apples, and vanilla bean ice cream.",
+          "image": "images/image_6.png"
+        }
+      ]
+    }
+  ]
+}

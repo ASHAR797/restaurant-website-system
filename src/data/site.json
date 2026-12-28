@@ -1,0 +1,146 @@
+{
+  "name": "Mercer Diner",
+  "description": "Neighborhood American diner.",
+  "url": "",
+  "logo": "",
+  "favicon": "favicon.svg",
+  "phone": "(212) 555-0184",
+  "phoneLink": "+12125550184",
+  "email": "hello@mercerdiner.com",
+  "orderLabel": "Order Now",
+  "nav": [
+    {
+      "label": "Home",
+      "href": "#top"
+    },
+    {
+      "label": "Menu",
+      "href": "#menu"
+    },
+    {
+      "label": "Our Story",
+      "href": "#story"
+    },
+    {
+      "label": "Gallery",
+      "href": "#gallery"
+    },
+    {
+      "label": "Reviews",
+      "href": "#reviews"
+    },
+    {
+      "label": "Contact",
+      "href": "#contact"
+    }
+  ],
+  "address": {
+    "street": "418 Mercer Street",
+    "area": "Just north of Canal St · New York, NY 10013",
+    "transit": "Subway: Canal St (A/C/E, 1) · 3 min walk"
+  },
+  "mapQuery": "418 Mercer Street, New York, NY 10013",
+  "hours": [
+    {
+      "days": "Monday – Friday",
+      "time": "7:00 AM – 10:00 PM"
+    },
+    {
+      "days": "Saturday – Sunday",
+      "time": "7:00 AM – 11:00 PM"
+    }
+  ],
+  "social": [
+    {
+      "label": "Instagram",
+      "url": "https://instagram.com"
+    },
+    {
+      "label": "Facebook",
+      "url": "https://facebook.com"
+    }
+  ],
+  "hero": {
+    "badge": "Neighborhood Diner · Open Daily",
+    "title": "Hot coffee, buttermilk pancakes, and a booth waiting.",
+    "text": "Serving classic American breakfast all day, smash burgers, crisp sandwiches, and homemade pie on Mercer Street.",
+    "image": "images/image_1.png",
+    "imageAlt": "Stack of buttermilk pancakes with butter and warm maple syrup"
+  },
+  "story": {
+    "label": "Our Story",
+    "title": "A neighborhood fixture since day one.",
+    "image": "images/image_7.png",
+    "imageAlt": "Booths inside the diner",
+    "paragraphs": [
+      "Mercer Diner brings together an open griddle, bottomless diner coffee, and familiar comfort food made from scratch every morning.",
+      "Whether you are stopping in for early eggs before work or a late-night slice of apple pie, there is always a seat at the counter."
+    ]
+  },
+  "contact": {
+    "label": "Get in Touch",
+    "title": "Questions or Group Orders",
+    "phoneLabel": "Direct Pickup Line",
+    "button": "Call to Confirm",
+    "text": "Planning a morning office coffee and pancake order or have a question about today&#39;s specials? Send us a quick note or call the counter directly."
+  },
+  "visit": {
+    "label": "Location & Directions",
+    "title": "Visit Mercer Diner"
+  },
+  "gallery": {
+    "label": "Inside Mercer Diner",
+    "title": "Life at the Counter",
+    "text": "Fresh house roast, hand-spun shakes, and our open griddle from morning through late evening.",
+    "items": [
+      {
+        "image": "images/gallery_1.png",
+        "alt": "Pancakes and burgers on an open diner griddle",
+        "caption": "Open Griddle Morning Rush",
+        "tag": "All Day"
+      },
+      {
+        "image": "images/gallery_2.png",
+        "alt": "Black coffee poured into a cream diner mug",
+        "caption": "Bottomless House Roast",
+        "tag": "Counter"
+      },
+      {
+        "image": "images/gallery_3.png",
+        "alt": "Strawberry and vanilla milkshakes with whipped cream",
+        "caption": "Hand-Spun Milkshakes",
+        "tag": "Fountain"
+      },
+      {
+        "image": "images/gallery_4.png",
+        "alt": "Glass display case with apple and berry pies",
+        "caption": "Homemade Orchard Pie Case",
+        "tag": "Baked Daily"
+      }
+    ]
+  },
+  "reviews": {
+    "label": "Guest Reviews",
+    "title": "What Neighbors Say",
+    "average": "4.9",
+    "note": "Sample reviews",
+    "tag": "Sample review",
+    "items": [
+      {
+        "score": "5.0",
+        "text": "Best buttermilk pancakes in the neighborhood and the coffee cup never hits empty.",
+        "name": "Marcus T."
+      },
+      {
+        "score": "4.9",
+        "text": "Clean booths, fast pickup, and the double smash burger is always cooked right.",
+        "name": "Hannah L."
+      },
+      {
+        "score": "5.0",
+        "text": "Friendly counter service and warm apple pie that tastes like home.",
+        "name": "Sam K."
+      }
+    ]
+  }
+}
